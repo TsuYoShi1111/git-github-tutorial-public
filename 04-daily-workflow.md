@@ -304,9 +304,9 @@ flowchart LR
 
 GitHub上にだけ `README.md` が存在する状態になりました。
 
-[SCREENSHOT: 04-daily-pull-button.png - VSCode右下の更新ボタン]
+[SCREENSHOT: 04-daily-pull-button.png - VSCode左下の更新ボタン]
 
-3. VSCodeを開き、右下の **更新ボタン（同期アイコン）** をクリック
+3. VSCodeを開き、左下（ブランチ名の隣）の **更新ボタン（同期アイコン）** をクリック
 
 これで `origin/main` から最新を取得（プル）し、ローカルに `README.md` が追加されます。
 
@@ -324,7 +324,7 @@ flowchart LR
     C --> D["⬆️ Push"]
     D --> E["📨 PR作成"]
     E --> F["🔀 Merge"]
-    F --> G["✅ Issue自動Close<br/>+ ブランチ自動削除"]
+    F --> G["✅ Issue自動Close<br/>+ ブランチ削除"]
 ```
 
 ### Issue作成
@@ -346,7 +346,7 @@ Issueには `#2` のように **連番の番号** が振られます。
 
 [SCREENSHOT: 04-daily-issue-branch-name.png - ブランチ名確認]
 
-2. ブランチ名はそのままでOK（Issue名 + Issue番号で自動生成）
+2. ブランチ名はそのままでOK（Issue番号 + Issue名で自動生成。例: `2-d1`）
 3. **`Create branch`** をクリック
 
 > 💡 これで、Issue とブランチが自動で紐付きます。
@@ -397,8 +397,8 @@ PRを作成 → `Merge pull request` → `Confirm merge` でマージ完了。
 Issuesタブを見ると、そのIssueは消えています。
 入力ボックスの `state:open` を削除すると、解決済（`Closed`）も含めて表示されます。
 
-> 💡 **Issueから作ったブランチは、PRをマージすると自動で削除されます。**
-> 後片付けまで自動でやってくれて便利。
+> 💡 **PRをマージしたあとのブランチは、PR画面の `Delete branch` ボタンで削除できます。**
+> リポジトリの **Settings → General** で「Automatically delete head branches」をオンにしておくと、マージのたびに自動で削除されて便利です（初期設定ではオフ）。
 
 ---
 
@@ -408,13 +408,13 @@ Issuesタブを見ると、そのIssueは消えています。
 |--------------|----------------|------|
 | ステージング | Source Control の `+` | 次のコミットに含める |
 | コミット | Source Control の `Commit` | ローカルに保存 |
-| Sync Changes（同期） | Source Control の `Sync Changes` ／ 右下の更新ボタン | Pull + Push（どちらも同じ動作） |
+| Sync Changes（同期） | Source Control の `Sync Changes` ／ 左下の更新ボタン | Pull + Push（どちらも同じ動作） |
 | Push のみ | Source Control の `︙` → Push | ローカル → GitHub |
 | Pull のみ | Source Control の `︙` → Pull | GitHub → ローカル |
 | ブランチ作成 | 左下の `main` をクリック | 別レーンで作業 |
 | Publish Branch | Source Control 上部のボタン | 新ブランチをGitHubに送る |
 
-> 💡 **`Sync Changes` ボタンと右下の更新ボタンは同じ機能（Pull + Push）です。**
+> 💡 **`Sync Changes` ボタンと左下の更新ボタンは同じ機能（Pull + Push）です。**
 > どちらを押してもOK。「Pullだけ」「Pushだけ」を厳密に分けたい場合のみ三点リーダー（︙）から選びます。
 
 ---

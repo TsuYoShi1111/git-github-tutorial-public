@@ -22,8 +22,10 @@ flowchart LR
     GH <--> CC["🤖 Claude Code / Codex"]
 ```
 
-GitHubを使えるようになっておくと、最近話題のAIサービスと連携してより便利にできます。
+GitHubを使えるようになっておくと、いろいろなAIサービスと連携してより便利にできます。
 代表的な連携先を見ていきましょう。
+
+> ※ この章のサービス名・機能・対象プランは 2026年11月時点の情報です。AIサービスは変化が速いので、使う前に各公式サイトで確認してください。
 
 ---
 
@@ -31,7 +33,8 @@ GitHubを使えるようになっておくと、最近話題のAIサービスと
 
 [SCREENSHOT: 07-ai-google-ai-studio.png - Google AI Studio画面]
 
-Google AI Studio では **無料で Gemini を使ってバイブコーディング** できます。
+Google AI Studio では **Gemini を使ってバイブコーディング**（Build モード）できます。
+作ったアプリは、画面上部の **GitHub アイコン** からリポジトリを作成して、そのまま GitHub に保存できます。
 
 ### 連携の流れ
 
@@ -57,7 +60,9 @@ flowchart LR
 
 [SCREENSHOT: 07-ai-manus.png - Manus画面]
 
-Manusも、バイブコーディングしたあとにGitHubと連携できるようになりました。
+Manusも、バイブコーディングしたあとにGitHubと連携できます。
+
+> ※ Manus は 2025年12月に Meta による買収が発表されました。機能や提供のしかたが変わる可能性があるので、使う前に公式情報を確認してください。
 
 ### Manusの面白いポイント
 
@@ -78,6 +83,7 @@ flowchart LR
 [SCREENSHOT: 07-ai-chatgpt-github.png - ChatGPTとGitHub接続]
 
 GitHubを接続することで、リポジトリの中身に対して直接質問できます。
+（接続のしかたや使えるプランはサービスごとに違います。ChatGPT では、プランや機能によって GitHub を使えない場合もあります）
 
 | 使い方 | 例 |
 |--------|----|
@@ -292,7 +298,7 @@ README.md を以下の構成で書いてください。
 | 拡張機能 | 特徴 |
 |----------|------|
 | **Claude Code** | チャット欄から指示するだけでファイル編集・Git操作まで完了 |
-| **Codex** | ChatGPT契約があれば追加費用なし。Claude Codeと並ぶ強力さ |
+| **Codex** | ChatGPT の各プランに含まれる（使える量はプランごとに上限あり）。Claude Codeと並ぶ強力さ |
 
 導入のメリット:
 - VSCodeを離れずにすべて完結
@@ -350,7 +356,7 @@ flowchart LR
 - stash（一時退避）
 - rebase / cherry-pick
 - force push の安全な使い方
-- BFG Repo-Cleaner（履歴の完全削除）
+- git-filter-repo（履歴の完全削除）
 
 > 💡 **どれもAIに聞けば、あなたの状況に合った手順を教えてくれます。**
 

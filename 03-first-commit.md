@@ -123,7 +123,8 @@ flowchart LR
 > ⭕ 「README作成」
 
 > 💡 **AIにコミットメッセージを考えてもらえます**
-> ステージング後、コミットメッセージ入力欄の右にある **キラキラアイコン** を押すと、AIが変更内容から自動でメッセージを生成してくれます。
+> ステージング後、コミットメッセージ入力欄の右にある **キラキラアイコン**（`Generate Commit Message`）を押すと、AIが変更内容から自動でメッセージを生成してくれます。
+> ※ この機能を使うには、VS Code で **GitHub Copilot にサインイン** しておく必要があります（アイコンが見えないときは、まずサインインを確認してください）。
 
 [SCREENSHOT: 03-first-commit-ai-message.png - AIメッセージ生成ボタン]
 [SCREENSHOT: 03-first-commit-graph.png - GRAPHにコミット表示]
