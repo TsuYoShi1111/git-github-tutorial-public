@@ -259,13 +259,13 @@ flowchart LR
 
 ```mermaid
 flowchart LR
-    A["📨 GitHub PR & Issues"] --> Goal["🚀 効率UP"]
+    A["📨 GitHub Pull Requests"] --> Goal["🚀 効率UP"]
     B["🔍 GitLens"] --> Goal
     C["🌳 Git Graph"] --> Goal
     D["🤖 Claude Code / Codex"] --> Goal
 ```
 
-#### ■ GitHub Pull Requests and Issues
+#### ■ GitHub Pull Requests
 
 **GitHubのWebサイトを開く手間が省ける**
 
@@ -325,7 +325,7 @@ flowchart LR
 - [ ] `.gitignore` を作成し、最低限の項目（`.env` / `node_modules/` / `.DS_Store`）を書ける
 - [ ] `.gitignore` は **未追跡ファイルにのみ有効** ということを理解した
 - [ ] Markdownの基本記法（見出し・リスト・コード・表）を使える
-- [ ] 拡張機能を3つ（GitHub PR & Issues / GitLens / Git Graph）入れた
+- [ ] 拡張機能を3つ（GitHub Pull Requests / GitLens / Git Graph）入れた
 
 ---
 

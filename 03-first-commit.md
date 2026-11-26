@@ -156,7 +156,7 @@ flowchart LR
 
 [SCREENSHOT: 03-first-commit-github-signin.png - GitHubサインイン]
 
-1. 「GitHubにサインインして使いますか?」と表示が出る → **`Allow`** をクリック
+1. 「GitHubにサインインして使いますか?」（英語表示では `The extension '…' wants to sign in using GitHub.`）と表示が出る → **`Allow`** をクリック
 2. ブラウザが開き、認証画面が表示される → **`Continue`** をクリック
 
 [SCREENSHOT: 03-first-commit-authorize-vscode.png - VSCode認証画面]
@@ -185,6 +185,7 @@ flowchart LR
 [SCREENSHOT: 03-first-commit-git-auth-modal.png - Git認証モーダル]
 
 `Sign in with your browser` をクリック → ブラウザで `Authorize git-ecosystem` をクリックして認証。
+（この画面は、Windows 版の Git に入っている **Git Credential Manager**（GitとGitHubのログインを仲立ちする部品）が出すものです。Mac など、出ない環境もあります。出なければこの手順は飛ばしてOKです）
 
 [SCREENSHOT: 03-first-commit-published.png - 認証成功メッセージ]
 

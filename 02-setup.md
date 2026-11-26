@@ -102,7 +102,7 @@ git push リモート名 ブランチ名
 | 🖱 直感的なGUI操作 | サイドバーの「Source Control」からボタン操作で完結 |
 | 👁 視覚的な差分確認 | 変更箇所が色分けで表示。コミット前にDiffを直感的に確認 |
 | ⚡ ワンクリック操作 | ステージング・コミット・プッシュ・プルが全部ボタン |
-| 📨 PR/Issueをエディタで | 拡張機能 `GitHub Pull Requests and Issues` で完結 |
+| 📨 PR/Issueをエディタで | 拡張機能 `GitHub Pull Requests` で完結 |
 | 🔀 コンフリクト解消UI | 「現在の変更」「取り込む変更」を並べて選ぶだけ |
 
 ---
@@ -236,10 +236,10 @@ git config --list
 
 | 拡張機能 | 何ができるか |
 |----------|--------------|
-| **GitHub Pull Requests and Issues** | VSCode内でPR作成・レビュー・Issue管理が完結 |
+| **GitHub Pull Requests**（旧名: GitHub Pull Requests and Issues） | VSCode内でPR作成・レビュー・Issue管理が完結 |
 | **GitLens** | コードの上にカーソルを置くと「いつ・誰が・何を」変えたか表示 |
 | **Git Graph** | ブランチの分岐・マージが路線図のように見える |
-| **Claude Code / Codex（拡張機能版）** | CLIを使わずVSCode内のチャットUIでAIエージェントを動かす |
+| **Claude Code / Codex（拡張機能版）** | CLIを使わずVSCode内のチャットUIでAIエージェントを動かす（拡張機能の一覧では「Claude Code for VS Code」「Codex – OpenAI's coding agent」という名前で出てきます） |
 
 > 💡 06章でこれらの拡張機能はもう少し詳しく紹介します。
 > **Git Graph は 05章「戻す系操作」で必須** なので、できれば今のうちに入れておきましょう。
